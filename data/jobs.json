@@ -1,11 +1,183 @@
 {
- "updated": "2026-11-29T15:40+00:00",
+ "updated": "2026-11-30T19:26+00:00",
  "sources": {
   "dezeen": 10,
   "riba": 0,
   "bespoke": 25
  },
  "jobs": [
+  {
+   "id": "dezeen:1135160",
+   "source": "dezeen",
+   "title": "Design and business lead",
+   "company": "Map Project Studio",
+   "location": "London, UK",
+   "country": "UK",
+   "salary_text": "Undisclosed",
+   "categories": [],
+   "posted": "2026-11-30",
+   "url": "https://www.dezeenjobs.com/job/map-project-studio-design-business-lead-1135160/",
+   "recruiter": false,
+   "salary_min": null,
+   "salary_max": null,
+   "role": "Senior",
+   "architecture": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "active": true,
+   "sponsor": false
+  },
+  {
+   "id": "dezeen:1135145",
+   "source": "dezeen",
+   "title": "Freelance designer maker",
+   "company": "ChopChop Workshop",
+   "location": "London, UK",
+   "country": "UK",
+   "salary_text": "Undisclosed",
+   "categories": [],
+   "posted": "2026-11-30",
+   "url": "https://www.dezeenjobs.com/job/chopchop-workshop-ltd-freelance-designer-maker-bespoke-joinery-interiors-1135145/",
+   "recruiter": false,
+   "salary_min": null,
+   "salary_max": null,
+   "role": "Other",
+   "architecture": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "active": true,
+   "sponsor": false
+  },
+  {
+   "id": "dezeen:1134792",
+   "source": "dezeen",
+   "title": "Project architect",
+   "company": "beyond design",
+   "location": "London, UK",
+   "country": "UK",
+   "salary_text": "Undisclosed",
+   "categories": [],
+   "posted": "2026-11-30",
+   "url": "https://www.dezeenjobs.com/job/beyond-design-project-architect-1134792/",
+   "recruiter": false,
+   "salary_min": null,
+   "salary_max": null,
+   "role": "Project Architect",
+   "architecture": true,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "active": true,
+   "sponsor": false
+  },
+  {
+   "id": "dezeen:1134990",
+   "source": "dezeen",
+   "title": "Part 2 architectural assistants and Part 3 qualified architects",
+   "company": "Arya Douge",
+   "location": "London, UK",
+   "country": "UK",
+   "salary_text": "Undisclosed",
+   "categories": [],
+   "posted": "2026-11-30",
+   "url": "https://www.dezeenjobs.com/job/arya-douge-part-2-architectural-assistants-and-part-3-qualified-architects-1134990/",
+   "recruiter": false,
+   "salary_min": null,
+   "salary_max": null,
+   "role": "Part 1/2",
+   "architecture": true,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "active": true,
+   "sponsor": false
+  },
+  {
+   "id": "dezeen:1133992",
+   "source": "dezeen",
+   "title": "Assistant interior designer - FF&E and procurement",
+   "company": "Johnson Naylor",
+   "location": "London, UK",
+   "country": "UK",
+   "salary_text": "Undisclosed",
+   "categories": [],
+   "posted": "2026-11-30",
+   "url": "https://www.dezeenjobs.com/job/johnson-naylor-assistant-interior-designer-ffe-and-procurement-1133992/",
+   "recruiter": false,
+   "salary_min": null,
+   "salary_max": null,
+   "role": "Interior",
+   "architecture": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "active": true,
+   "sponsor": true
+  },
+  {
+   "id": "dezeen:1133937",
+   "source": "dezeen",
+   "title": "Project architect",
+   "company": "Zulufish",
+   "location": "London, UK",
+   "country": "UK",
+   "salary_text": "Undisclosed",
+   "categories": [],
+   "posted": "2026-11-30",
+   "url": "https://www.dezeenjobs.com/job/zulufish-ltd-project-architect-1133937/",
+   "recruiter": false,
+   "salary_min": null,
+   "salary_max": null,
+   "role": "Project Architect",
+   "architecture": true,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "active": true,
+   "sponsor": false
+  },
+  {
+   "id": "bespoke:6f0f35e3-bc09-43bc-be11-000197ed5c0d",
+   "source": "bespoke",
+   "title": "Recruitment Consultant - Business Support",
+   "company": "(via Bespoke Careers)",
+   "location": "London",
+   "country": "UK",
+   "salary_text": "Undisclosed",
+   "categories": [
+    ""
+   ],
+   "posted": "2026-11-27",
+   "url": "https://www.bespokecareers.com/jobview/recruitment-consultant-business-support/6f0f35e3-bc09-43bc-be11-000197ed5c0d/",
+   "recruiter": true,
+   "salary_min": null,
+   "salary_max": null,
+   "role": "Other",
+   "architecture": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "active": true,
+   "sponsor": null
+  },
+  {
+   "id": "bespoke:a9d37e54-061a-4509-be0b-fdf00583d5f5",
+   "source": "bespoke",
+   "title": "HR Co-ordinator",
+   "company": "(via Bespoke Careers)",
+   "location": "London",
+   "country": "UK",
+   "salary_text": "Undisclosed",
+   "categories": [
+    ""
+   ],
+   "posted": "2026-11-24",
+   "url": "https://www.bespokecareers.com/jobview/hr-co-ordinator/a9d37e54-061a-4509-be0b-fdf00583d5f5/",
+   "recruiter": true,
+   "salary_min": null,
+   "salary_max": null,
+   "role": "Other",
+   "architecture": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "active": true,
+   "sponsor": null
+  },
   {
    "id": "dezeen:1134721",
    "source": "dezeen",
@@ -23,7 +195,7 @@
    "role": "Part 1/2",
    "architecture": true,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": false
   },
@@ -44,7 +216,7 @@
    "role": "Interior",
    "architecture": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": true
   },
@@ -65,7 +237,7 @@
    "role": "Project Architect",
    "architecture": true,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": false
   },
@@ -86,7 +258,7 @@
    "role": "Senior",
    "architecture": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": true
   },
@@ -108,7 +280,7 @@
    "architecture": false,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "active": true,
+   "active": false,
    "sponsor": true
   },
   {
@@ -129,7 +301,7 @@
    "architecture": false,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "active": true,
+   "active": false,
    "sponsor": false
   },
   {
@@ -150,7 +322,7 @@
    "architecture": true,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "active": true,
+   "active": false,
    "sponsor": false
   },
   {
@@ -171,7 +343,7 @@
    "architecture": false,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "active": true,
+   "active": false,
    "sponsor": true
   },
   {
@@ -192,7 +364,7 @@
    "architecture": false,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "active": true,
+   "active": false,
    "sponsor": true
   },
   {
@@ -213,7 +385,7 @@
    "architecture": false,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "active": true,
+   "active": false,
    "sponsor": true
   },
   {
@@ -235,7 +407,7 @@
    "role": "Architect",
    "architecture": true,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -258,7 +430,7 @@
    "role": "Senior",
    "architecture": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -281,7 +453,7 @@
    "role": "Senior",
    "architecture": true,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -304,7 +476,7 @@
    "role": "Project Architect",
    "architecture": true,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -327,7 +499,7 @@
    "role": "Architect",
    "architecture": true,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -350,7 +522,7 @@
    "role": "Other",
    "architecture": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -373,7 +545,7 @@
    "role": "Architect",
    "architecture": true,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -396,7 +568,7 @@
    "role": "Senior",
    "architecture": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -965,7 +1137,7 @@
    "role": "Interior",
    "architecture": false,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -988,7 +1160,7 @@
    "role": "Senior",
    "architecture": true,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -1011,7 +1183,7 @@
    "role": "Senior",
    "architecture": true,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -1076,7 +1248,7 @@
    "role": "Senior",
    "architecture": true,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -1225,7 +1397,7 @@
    "role": "Senior",
    "architecture": true,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -1311,7 +1483,7 @@
    "role": "Technologist",
    "architecture": true,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -1334,7 +1506,7 @@
    "role": "Technologist",
    "architecture": true,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -1525,7 +1697,7 @@
    "role": "Other",
    "architecture": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -1739,7 +1911,7 @@
    "role": "Associate",
    "architecture": false,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -1762,7 +1934,7 @@
    "role": "Technologist",
    "architecture": true,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -1785,7 +1957,7 @@
    "role": "Other",
    "architecture": false,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -1808,7 +1980,7 @@
    "role": "Other",
    "architecture": false,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -1831,7 +2003,7 @@
    "role": "Technologist",
    "architecture": true,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -1854,7 +2026,7 @@
    "role": "Other",
    "architecture": false,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -1877,7 +2049,7 @@
    "role": "Computational",
    "architecture": true,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "active": true,
    "sponsor": null
   },
@@ -1947,7 +2119,7 @@
    "architecture": true,
    "first_seen": "2026-11-04",
    "last_seen": "2026-11-29",
-   "active": true,
+   "active": false,
    "sponsor": null
   },
   {
@@ -1970,7 +2142,7 @@
    "architecture": false,
    "first_seen": "2026-11-04",
    "last_seen": "2026-11-29",
-   "active": true,
+   "active": false,
    "sponsor": null
   },
   {
