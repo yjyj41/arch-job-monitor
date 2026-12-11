@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:59+00:00",
+ "updated": "2026-12-11T23:41+00:00",
  "sources": {
   "dezeen": 0,
   "riba": 0,
@@ -25,7 +25,7 @@
    "role": "Other",
    "architecture": false,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -195,7 +195,7 @@
    "role": "Other",
    "architecture": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -953,7 +953,7 @@
    "role": "Other",
    "architecture": false,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -976,7 +976,7 @@
    "role": "Other",
    "architecture": false,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -1209,7 +1209,7 @@
    "role": "Architect",
    "architecture": true,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -1232,7 +1232,7 @@
    "role": "Senior",
    "architecture": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -1276,7 +1276,7 @@
    "role": "Senior",
    "architecture": true,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -1299,7 +1299,7 @@
    "role": "Project Architect",
    "architecture": true,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -1322,7 +1322,7 @@
    "role": "Architect",
    "architecture": true,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -1368,7 +1368,7 @@
    "role": "Architect",
    "architecture": true,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -1391,7 +1391,7 @@
    "role": "Senior",
    "architecture": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -1939,7 +1939,7 @@
    "role": "Interior",
    "architecture": false,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -1962,7 +1962,7 @@
    "role": "Senior",
    "architecture": true,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -1985,7 +1985,7 @@
    "role": "Senior",
    "architecture": true,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -2050,7 +2050,7 @@
    "role": "Senior",
    "architecture": true,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -2308,7 +2308,7 @@
    "role": "Technologist",
    "architecture": true,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -2713,7 +2713,7 @@
    "role": "Associate",
    "architecture": false,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -2736,7 +2736,7 @@
    "role": "Technologist",
    "architecture": true,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -2759,7 +2759,7 @@
    "role": "Other",
    "architecture": false,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -2782,7 +2782,7 @@
    "role": "Other",
    "architecture": false,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -2805,7 +2805,7 @@
    "role": "Technologist",
    "architecture": true,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -2828,7 +2828,7 @@
    "role": "Other",
    "architecture": false,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -2851,7 +2851,7 @@
    "role": "Computational",
    "architecture": true,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -2920,7 +2920,7 @@
    "role": "Architect",
    "architecture": true,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
@@ -3058,7 +3058,7 @@
    "role": "Architect",
    "architecture": true,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "active": true,
    "sponsor": null
   },
