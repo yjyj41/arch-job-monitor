@@ -1,11 +1,126 @@
 {
- "updated": "2026-12-13T21:51+00:00",
+ "updated": "2026-12-15T02:00+00:00",
  "sources": {
   "dezeen": 0,
   "riba": 0,
-  "bespoke": 21
+  "bespoke": 25
  },
  "jobs": [
+  {
+   "id": "bespoke:816f6c56-3847-4827-bc6a-c69682853092",
+   "source": "bespoke",
+   "title": "Midweight Interior Designer - 3 Month Contract",
+   "company": "(via Bespoke Careers)",
+   "location": "London",
+   "country": "UK",
+   "salary_text": "Undisclosed",
+   "categories": [
+    ""
+   ],
+   "posted": "2026-12-14",
+   "url": "https://www.bespokecareers.com/jobview/midweight-interior-designer-3-month-contract/816f6c56-3847-4827-bc6a-c69682853092/",
+   "recruiter": true,
+   "salary_min": null,
+   "salary_max": null,
+   "role": "Interior",
+   "architecture": false,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "active": true,
+   "sponsor": null
+  },
+  {
+   "id": "bespoke:a2addd89-421e-45a2-804b-b4f37130cbe0",
+   "source": "bespoke",
+   "title": "Project Operations Lead",
+   "company": "(via Bespoke Careers)",
+   "location": "London",
+   "country": "UK",
+   "salary_text": "Undisclosed",
+   "categories": [
+    ""
+   ],
+   "posted": "2026-12-14",
+   "url": "https://www.bespokecareers.com/jobview/project-operations-lead/a2addd89-421e-45a2-804b-b4f37130cbe0/",
+   "recruiter": true,
+   "salary_min": null,
+   "salary_max": null,
+   "role": "Senior",
+   "architecture": false,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "active": true,
+   "sponsor": null
+  },
+  {
+   "id": "bespoke:bcf4ff9c-397d-4021-9fb7-d0c85109553f",
+   "source": "bespoke",
+   "title": "Commercial Contract Manager",
+   "company": "(via Bespoke Careers)",
+   "location": "London",
+   "country": "UK",
+   "salary_text": "Undisclosed",
+   "categories": [
+    ""
+   ],
+   "posted": "2026-12-14",
+   "url": "https://www.bespokecareers.com/jobview/commercial-contract-manager/bcf4ff9c-397d-4021-9fb7-d0c85109553f/",
+   "recruiter": true,
+   "salary_min": null,
+   "salary_max": null,
+   "role": "Other",
+   "architecture": false,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "active": true,
+   "sponsor": null
+  },
+  {
+   "id": "bespoke:86a379e4-a0d8-4840-90b0-ccd18a38778f",
+   "source": "bespoke",
+   "title": "Midweight Designer with Revit",
+   "company": "(via Bespoke Careers)",
+   "location": "London",
+   "country": "UK",
+   "salary_text": "Undisclosed",
+   "categories": [
+    ""
+   ],
+   "posted": "2026-12-14",
+   "url": "https://www.bespokecareers.com/jobview/midweight-designer-with-revit/86a379e4-a0d8-4840-90b0-ccd18a38778f/",
+   "recruiter": true,
+   "salary_min": null,
+   "salary_max": null,
+   "role": "Technologist",
+   "architecture": false,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "active": true,
+   "sponsor": null
+  },
+  {
+   "id": "bespoke:50211476-a43e-4025-991c-dcd8eb0e8017",
+   "source": "bespoke",
+   "title": "Bid Coordinator",
+   "company": "(via Bespoke Careers)",
+   "location": "London",
+   "country": "UK",
+   "salary_text": "Undisclosed",
+   "categories": [
+    ""
+   ],
+   "posted": "2026-12-03",
+   "url": "https://www.bespokecareers.com/jobview/bid-coordinator/50211476-a43e-4025-991c-dcd8eb0e8017/",
+   "recruiter": true,
+   "salary_min": null,
+   "salary_max": null,
+   "role": "Other",
+   "architecture": false,
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "active": true,
+   "sponsor": null
+  },
   {
    "id": "bespoke:6165b90e-1cc2-432d-a20a-8b51778f7ae3",
    "source": "bespoke",
@@ -25,7 +140,7 @@
    "role": "Other",
    "architecture": false,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "active": true,
    "sponsor": null
   },
@@ -195,7 +310,7 @@
    "role": "Other",
    "architecture": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "active": true,
    "sponsor": null
   },
@@ -953,7 +1068,7 @@
    "role": "Other",
    "architecture": false,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "active": true,
    "sponsor": null
   },
@@ -976,7 +1091,7 @@
    "role": "Other",
    "architecture": false,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "active": true,
    "sponsor": null
   },
@@ -1209,7 +1324,7 @@
    "role": "Architect",
    "architecture": true,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "active": true,
    "sponsor": null
   },
@@ -1232,7 +1347,7 @@
    "role": "Senior",
    "architecture": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "active": true,
    "sponsor": null
   },
@@ -1276,7 +1391,7 @@
    "role": "Senior",
    "architecture": true,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "active": true,
    "sponsor": null
   },
@@ -1299,7 +1414,7 @@
    "role": "Project Architect",
    "architecture": true,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "active": true,
    "sponsor": null
   },
@@ -1322,7 +1437,7 @@
    "role": "Architect",
    "architecture": true,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "active": true,
    "sponsor": null
   },
@@ -1350,29 +1465,6 @@
    "sponsor": null
   },
   {
-   "id": "bespoke:57076f38-ae55-4baf-be1e-26ba299cf3d7",
-   "source": "bespoke",
-   "title": "Lead Technical Designer",
-   "company": "(via Bespoke Careers)",
-   "location": "London",
-   "country": "UK",
-   "salary_text": "Undisclosed",
-   "categories": [
-    ""
-   ],
-   "posted": "2026-11-03",
-   "url": "https://www.bespokecareers.com/jobview/lead-technical-designer/57076f38-ae55-4baf-be1e-26ba299cf3d7/",
-   "recruiter": true,
-   "salary_min": null,
-   "salary_max": null,
-   "role": "Senior",
-   "architecture": false,
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-13",
-   "active": true,
-   "sponsor": null
-  },
-  {
    "id": "bespoke:6b28eae2-29b5-492a-bbaf-abfc503fa5d3",
    "source": "bespoke",
    "title": "Healthcare Architect",
@@ -1391,8 +1483,31 @@
    "role": "Architect",
    "architecture": true,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-12",
-   "active": false,
+   "last_seen": "2026-12-15",
+   "active": true,
+   "sponsor": null
+  },
+  {
+   "id": "bespoke:57076f38-ae55-4baf-be1e-26ba299cf3d7",
+   "source": "bespoke",
+   "title": "Lead Technical Designer",
+   "company": "(via Bespoke Careers)",
+   "location": "London",
+   "country": "UK",
+   "salary_text": "Undisclosed",
+   "categories": [
+    ""
+   ],
+   "posted": "2026-11-03",
+   "url": "https://www.bespokecareers.com/jobview/lead-technical-designer/57076f38-ae55-4baf-be1e-26ba299cf3d7/",
+   "recruiter": true,
+   "salary_min": null,
+   "salary_max": null,
+   "role": "Senior",
+   "architecture": false,
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-15",
+   "active": true,
    "sponsor": null
   },
   {
@@ -1939,7 +2054,7 @@
    "role": "Interior",
    "architecture": false,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "active": true,
    "sponsor": null
   },
@@ -1962,8 +2077,8 @@
    "role": "Senior",
    "architecture": true,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-12",
-   "active": false,
+   "last_seen": "2026-12-15",
+   "active": true,
    "sponsor": null
   },
   {
@@ -1985,8 +2100,8 @@
    "role": "Senior",
    "architecture": true,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-12",
-   "active": false,
+   "last_seen": "2026-12-15",
+   "active": true,
    "sponsor": null
   },
   {
@@ -2050,7 +2165,7 @@
    "role": "Senior",
    "architecture": true,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "active": true,
    "sponsor": null
   },
@@ -2308,7 +2423,7 @@
    "role": "Technologist",
    "architecture": true,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "active": true,
    "sponsor": null
   },
@@ -2713,7 +2828,7 @@
    "role": "Associate",
    "architecture": false,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "active": true,
    "sponsor": null
   },
@@ -2736,7 +2851,7 @@
    "role": "Technologist",
    "architecture": true,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "active": true,
    "sponsor": null
   },
@@ -2760,7 +2875,7 @@
    "architecture": false,
    "first_seen": "2026-11-04",
    "last_seen": "2026-12-13",
-   "active": true,
+   "active": false,
    "sponsor": null
   },
   {
@@ -2782,7 +2897,7 @@
    "role": "Other",
    "architecture": false,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "active": true,
    "sponsor": null
   },
@@ -2805,7 +2920,7 @@
    "role": "Technologist",
    "architecture": true,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "active": true,
    "sponsor": null
   },
@@ -2829,7 +2944,7 @@
    "architecture": false,
    "first_seen": "2026-11-04",
    "last_seen": "2026-12-13",
-   "active": true,
+   "active": false,
    "sponsor": null
   },
   {
@@ -2852,7 +2967,7 @@
    "architecture": true,
    "first_seen": "2026-11-04",
    "last_seen": "2026-12-13",
-   "active": true,
+   "active": false,
    "sponsor": null
   },
   {
@@ -2921,7 +3036,7 @@
    "architecture": true,
    "first_seen": "2026-11-04",
    "last_seen": "2026-12-13",
-   "active": true,
+   "active": false,
    "sponsor": null
   },
   {
