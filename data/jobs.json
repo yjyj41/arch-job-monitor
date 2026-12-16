@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-16T02:27+00:00",
+ "updated": "2026-12-16T17:22+00:00",
  "sources": {
   "dezeen": 0,
   "riba": 0,
-  "bespoke": 25
+  "bespoke": 24
  },
  "jobs": [
   {
@@ -187,7 +187,7 @@
    "architecture": false,
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "sponsor": null
   },
   {
